@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ma'ed Hewan Ladies Program</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <div class="logo">Ma'ed Hewan</div>
+      <button class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav id="nav">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#monthly-theme" class="nav-link">Theme</a></li>
+          <li><a href="#signup" class="nav-link">Join</a></li>
+          <li><a href="#calendar" class="nav-link">Calendar</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="auth-buttons">
+            <button id="loginBtn" class="btn btn-outline">Login</button>
+            <button id="registerBtn" class="btn btn-primary">Register</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="language-toggle">
+        <button id="lang-am" class="active">🇪🇹 አማርኛ</button>
+        <button id="lang-en">🇬🇧 English</button>
+        <button id="lang-or">🌍 Afaan Oromoo</button>
+      </div>
+      <h1 class="lang am active">በእምነት የተመሠረተ ሴቶች ማኅበር</h1>
+      <p class="lang am active">የማእድ ሕዋን ፕሮግራም ሴቶችን በመንፈሳዊ እድገት፣ በማህበራዊ ግንኙነት እና በማህበረሰብ አገልግሎት ለማበረታታት የተዘጋጀ ነው።</p>
+
+      <h1 class="lang en">A Fellowship of Women Rooted in Faith</h1>
+      <p class="lang en">The Ma'ed Hewan Program is designed to empower women through spiritual growth, social connection, and community service.</p>
+
+      <h1 class="lang or">Waldaa Dubartootaa Amantii Irra Ijaarame</h1>
+      <p class="lang or">Sagantaan Ma'ed Hewan dubartoota guddina fayyaa, walqunnamtii hawaasaa fi tajaajila hawaasaa keessatti kan gargaaru dha.</p>
+      
+      <div class="hero-buttons">
+        <a href="#signup" class="btn btn-primary">Join Us</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title lang am active">ስለ ፕሮግራሙ</h2>
+      <h2 class="section-title lang en">About the Program</h2>
+      <h2 class="section-title lang or">Waa'ee Saganta</h2>
+      
+      <div class="about-content">
+        <div class="about-text">
+          <p class="lang am active">የማእድ �ዋን ፕሮግራም ሴቶችን በመንፈሳዊ፣ ማህበራዊ እና ሙያዊ ደረጃ ለማዳበር የተዘጋጀ ነው።</p>
+          <p class="lang en">Ma'ed Hewan is a program designed to nurture women spiritually, socially, and professionally.</p>
+          <p class="lang or">Ma'ed Hewan sagantaa dubartoota guddina fayyaa, hawaasaa fi professional taasisuuf kan qophaa'e dha.</p>
+          
+          <div class="features">
+            <div class="feature">
+              <i class="fas fa-pray"></i>
+              <h3 class="lang am active">መንፈሳዊ እድገት</h3>
+              <h3 class="lang en">Spiritual Growth</h3>
+              <h3 class="lang or">Guddina Fayyaa</h3>
+            </div>
+            <div class="feature">
+              <i class="fas fa-hands-helping"></i>
+              <h3 class="lang am active">ማህበረሰብ አገልግሎት</h3>
+              <h3 class="lang en">Community Service</h3>
+              <h3 class="lang or">Tajaajila Hawaasaa</h3>
+            </div>
+            <div class="feature">
+              <i class="fas fa-users"></i>
+              <h3 class="lang am active">የማህበራዊ አውድ</h3>
+              <h3 class="lang en">Social Network</h3>
+              <h3 class="lang or">Marii Hawaasaa</h3>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <img src="images/women-group.jpg" alt="Women in fellowship">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Monthly Theme Section -->
+  <section id="monthly-theme" class="section theme-section">
+    <div class="container">
+      <h2 class="section-title lang am active">የወሩ ጭብጥ</h2>
+      <h2 class="section-title lang en">Monthly Theme</h2>
+      <h2 class="section-title lang or">Mata Duree Ji'a</h2>
+      
+      <div class="theme-content" id="theme-container">
+        <!-- Content will be loaded via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Signup Section -->
+  <section id="signup" class="section signup-section">
+    <div class="container">
+      <h2 class="section-title lang am active">ተመዝገቢ</h2>
+      <h2 class="section-title lang en">Join Us</h2>
+      <h2 class="section-title lang or">Nu Biraa Taa'aa</h2>
+      
+      <form id="registrationForm" class="registration-form">
+        <div class="form-group">
+          <input type="text" id="fullName" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="phone" placeholder="Phone Number">
+        </div>
+        <div class="form-group">
+          <select id="language" required>
+            <option value="">Preferred Language</option>
+            <option value="am">አማርኛ</option>
+            <option value="en">English</option>
+            <option value="or">Afaan Oromoo</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea id="message" placeholder="Why do you want to join?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Calendar Section -->
+  <section id="calendar" class="section calendar-section">
+    <div class="container">
+      <h2 class="section-title lang am active">የምርምር መርሐ ግብር</h2>
+      <h2 class="section-title lang en">Program Calendar</h2>
+      <h2 class="section-title lang or">Kalendar Sagantaa</h2>
+      
+      <div class="calendar-container" id="calendar-container">
+        <!-- Calendar will be loaded via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <h2 class="section-title lang am active">ፎቶ ማኅደር</h2>
+      <h2 class="section-title lang en">Gallery</h2>
+      <h2 class="section-title lang or">Galarii</h2>
+      
+      <div class="gallery-grid" id="gallery-container">
+        <!-- Images will be loaded via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title lang am active">አግኙን</h2>
+      <h2 class="section-title lang en">Contact Us</h2>
+      <h2 class="section-title lang or">Nu Qunnamaa</h2>
+      
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <p>Addis Ababa, Ethiopia</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <p>+251 912 345 678</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <p>info@maedhewan.org</p>
+          </div>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <input type="text" id="contactName" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="contactEmail" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea id="contactMessage" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">Ma'ed Hewan</div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#signup">Join</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-telegram"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2023 Ma'ed Hewan Ladies Program. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <input type="email" id="loginEmail" placeholder="Email" required>
+        </div>
+        <div class="form-group">
+          <input type="password" id="loginPassword" placeholder="Password" required>
+        </div>
+        <div class="form-options">
+          <label>
+            <input type="checkbox" id="rememberMe"> Remember me
+          </label>
+          <a href="#" id="forgotPassword">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-primary">Login</button>
+      </form>
+      <p class="modal-footer">Don't have an account? <a href="#" id="showRegister">Register</a></p>
+    </div>
+  </div>
+
+  <!-- Register Modal -->
+  <div class="modal" id="registerModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Register</h2>
+      <form id="registerForm">
+        <div class="form-group">
+          <input type="text" id="registerName" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" id="registerEmail" placeholder="Email" required>
+        </div>
+        <div class="form-group">
+          <input type="password" id="registerPassword" placeholder="Password" required>
+        </div>
+        <div class="form-group">
+          <input type="password" id="registerConfirm" placeholder="Confirm Password" required>
+        </div>
+        <div class="form-group">
+          <select id="registerLanguage" required>
+            <option value="">Preferred Language</option>
+            <option value="am">አማርኛ</option>
+            <option value="en">English</option>
+            <option value="or">Afaan Oromoo</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Register</button>
+      </form>
+      <p class="modal-footer">Already have an account? <a href="#" id="showLogin">Login</a></p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
